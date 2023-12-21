@@ -15,3 +15,5 @@ RealtimeIO for LinuxCNC based on an FPGA
 * supports Open and Closed-Loop
 * multiple and mixed joint types (like Stepper, DC-Servo, RC-Servo)
 
+
+[Plugins](Plugins/General.md)
